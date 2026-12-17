@@ -10,6 +10,8 @@ how it is built. A **run** is one teardown of one site. The `web-teardown` comma
 finds the facts and drafts the design; you judge them and write the report, a system-design
 write-up run in reverse: from the running site back to its requirements and decisions.
 
+Where `web-teardown` is not on PATH, run `../../bin/web-teardown` from this skill's folder.
+
 ```text
 tools check ─▶ opening question ─▶ start ─▶ capture ─▶ analyze ─▶ report.md ─▶ end
 ```
