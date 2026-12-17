@@ -22,7 +22,7 @@ from teardown import browser, capture, crawl  # noqa: E402
 SITE = 'https://fixture.invalid'
 RUN = 'fixture.invalid-2026-01-02'
 ASSET = f'{SITE}/app.js'
-PRIVATE = ('/Users/fixture-person', 'person@fixture.invalid', 'FAKE-PASSWORD', 'FAKE-TOKEN')
+PRIVATE = ('/home/fixture-person', 'person@fixture.invalid', 'FAKE-PASSWORD', 'FAKE-TOKEN')
 TOOL_SAID = (f'Error: spawn {PRIVATE[0]}/.local/share/tools/chrome ENOENT for {PRIVATE[1]} password={PRIVATE[2]} '
              f'at {SITE}/?token={PRIVATE[3]}')
 
