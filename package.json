@@ -1,6 +1,6 @@
 {
   "name": "web-teardown",
-  "version": "0.1.0",
+  "version": "0.1.0-rc.1",
   "description": "Take a running website apart and explain how it is built, from the evidence a browser records, in a front-end system-design report.",
   "private": true,
   "license": "MIT",

@@ -9,7 +9,7 @@ A plugin repo: one skill, its command and its tests.
 - `tests/`: unittest. No real `~/.local`, network or browser; tests use a temp `HOME`.
 - `.claude-plugin/`, `.antigravity-plugin/`, `package.json`: manifests. Keep the version the same in all three.
 
-## Check
+## Verify
 
 ```bash
 python3 -m unittest discover -s tests

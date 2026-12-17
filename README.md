@@ -25,7 +25,7 @@ tests/                                  ← tests for the command; no browser, n
 | Pi | `pi install git:github.com/jasonsie/web-teardown` |
 | Antigravity | `agy plugin install https://github.com/jasonsie/web-teardown` |
 
-[agent-setup](https://github.com/jasonsie/agent-setup) installs it in all four.
+[agent-setup](https://github.com/jasonsie/agent-setup) will install it in all four.
 
 Claude Code puts `bin/` on its shell's PATH. In the other three, link the command onto PATH
 yourself, for example `ln -s "$PWD/bin/web-teardown" ~/.local/bin/web-teardown` from a clone.
@@ -82,7 +82,8 @@ A run's raw capture is kept for 14 days for follow-up questions. `start` removes
 | Agents | none shipped | none shipped | none shipped | none shipped |
 
 The skill's text asks for a pop-up question where the CLI has one and plain text otherwise.
-No column has been tried yet; the table states what the files ship, not a tested result.
+Checked on macOS: the plugin installs in all four and each lists the skill. A whole teardown has not been run from this
+repo yet.
 
 ## Develop
 
