@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "web-teardown-marketplace",
+  "description": "Marketplace for the web-teardown plugin: take a website apart and explain how it is built.",
+  "owner": {
+    "name": "jasonsie"
+  },
+  "plugins": [
+    {
+      "name": "web-teardown",
+      "description": "Take a running website apart and explain how it is built, from the evidence a browser records, in a front-end system-design report.",
+      "author": {
+        "name": "jasonsie"
+      },
+      "source": "./",
+      "category": "development"
+    }
+  ]
+}

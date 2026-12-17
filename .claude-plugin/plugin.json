@@ -1,0 +1,18 @@
+{
+  "name": "web-teardown",
+  "version": "0.1.0",
+  "description": "Take a running website apart and explain how it is built, from the evidence a browser records, in a front-end system-design report.",
+  "author": {
+    "name": "jasonsie"
+  },
+  "homepage": "https://github.com/jasonsie/web-teardown",
+  "repository": "https://github.com/jasonsie/web-teardown",
+  "license": "MIT",
+  "keywords": [
+    "web",
+    "teardown",
+    "reverse-engineering",
+    "browser",
+    "system-design"
+  ]
+}
